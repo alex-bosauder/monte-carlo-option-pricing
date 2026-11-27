@@ -43,8 +43,7 @@ def est_anti(n, g):
     return np.mean(exp(-r * T) * np.maximum(ST - K, 0))
 
 def est_cv(n, g):
-    z = g.standard_normal(n // 2)
-    z = np.concatenate([z, -z])
+    z = g.standard_normal(n)                # plain sampling, so the gain is from the control alone
     ST = S0 * np.exp((r - 0.5 * sigma**2) * T + sigma * sqrt(T) * z)
     pay = exp(-r * T) * np.maximum(ST - K, 0)
     ctrl = exp(-r * T) * ST          # known mean S0
