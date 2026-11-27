@@ -2,7 +2,7 @@
 
 This is a small simulation project I did alongside my BSc in Financial Mathematics at the University of Surrey. It is not coursework. I used AI to help fix code. I ran it, checked the output against known results and went through it line by line, so I can explain every part.
 
-I wanted to see how much the standard variance reduction tricks actually help, and how well delta hedging works when you can only rebalance a limited number of times. The model is geometric Brownian motion with S0 = 100, K = 100, r = 3%, sigma = 20% and T = 1.
+My aim was to test how much the standard variance reduction tricks actually help, and how well delta hedging works when you can only rebalance a limited number of times. The model is geometric Brownian motion with S0 = 100, K = 100, r = 3%, sigma = 20% and T = 1.
 
 ## What I looked at
 - **European call.** Plain, antithetic and control variate estimators, all checked against the Black-Scholes price of 9.413. The error falls like N^-0.5 for all three, as it should. At 100,000 paths the control variate cuts the variance by about 3.1 times and antithetic sampling by about 1.9 times.
