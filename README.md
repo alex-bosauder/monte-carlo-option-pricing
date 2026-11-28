@@ -1,6 +1,6 @@
 # Monte Carlo Option Pricing
 
-This is a small simulation project I did alongside my BSc in Financial Mathematics at the University of Surrey. It is not coursework. I used AI to help write and debug the code, and I checked the results against known values.
+This is a small simulation project I did alongside my BSc in Financial Mathematics at the University of Surrey. It is not coursework. 
 
 My aim was to test how much the standard variance reduction tricks actually help, and how well delta hedging works when you can only rebalance a limited number of times. The model is geometric Brownian motion with S0 = 100, K = 100, r = 3%, sigma = 20% and T = 1.
 
